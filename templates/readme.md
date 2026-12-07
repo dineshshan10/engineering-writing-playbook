@@ -1,59 +1,33 @@
-# Engineering README
-
-Use this as the entry point to a repository or engineering system. A reader should quickly understand whether it is relevant and how to get started.
-
-Copy the headings and replace the placeholders with project-specific information. Keep only sections relevant to the reader.
+# [Project name]
 
 ## Overview
 
-[Purpose] · [Audience] · [Outputs]
-
-Explain what the system does and who uses it. Avoid marketing copy and generic badges that obscure the purpose.
-
-## Architecture
-
-[Components and relationships]
-
-Provide just enough context to navigate the system. Link detailed designs rather than duplicating them.
+<!-- Explain what the project does, who it is for and its main outputs. Include architecture context only as needed. -->
 
 ## Prerequisites
 
-[Tools] · [Versions] · [Access requirements]
+<!-- List required tools, versions, access and environment requirements. -->
 
-List what a reader actually needs to start. Avoid undocumented local assumptions.
+## Installation and configuration
 
-## Setup and configuration
+<!-- Give verified steps in the correct order. Link configuration guidance and keep secrets out of the document. -->
 
-[Verified setup instructions] · [Configuration references]
+## Usage
 
-Give steps in executable order and explain required configuration. Never include secrets or invented commands.
+<!-- Explain how to run and verify the project. Use actual tested commands and expected results. -->
 
-## Run and verify
+## Repository structure
 
-[Tested commands] · [Expected output]
-
-Show how to run the system safely and confirm success. Distinguish local testing from production operations.
-
-## Repository layout
-
-[Path] · [Purpose]
-
-Explain important entry points and directories. Avoid a full file listing that will quickly become stale.
-
-## Ownership and support
-
-[Maintainer] · [Support channel] · [Last review]
-
-Identify where questions and issues belong. Keep ownership current.
+<!-- Describe important entry points or folders if they help navigation. -->
 
 ## Known limitations
 
-[Constraints and unsupported use cases]
+<!-- State relevant constraints or unsupported use cases. -->
 
-Set expectations about what the system cannot do. Avoid promising capabilities that have not been implemented.
+## Support and ownership
 
-## Related documentation
+<!-- Identify maintainers, support channels and links to relevant operational or design documentation. -->
 
-[Design, contract, runbook and decision links]
+## License
 
-Link authoritative documents so readers can find more detail without duplicating it.
+<!-- Link the actual license if one exists. Do not imply permission that has not been granted. -->
