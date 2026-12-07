@@ -1,39 +1,53 @@
 # Request for Comments (RFC)
 
-Seek feedback and a decision on a proposed direction.
+Use an RFC when a meaningful direction needs input or a decision across stakeholders. Small reversible changes may need only a pull request.
 
-## Metadata
+Copy the headings and replace the placeholders with project-specific information. Keep only sections relevant to the reader.
 
-[Status] · [Author] · [Decision owner] · [Reviewers] · [Decision date]
+## Header
+
+[Author] · [Status] · [Decision owner] · [Reviewers] · [Target date]
+
+Clarify who provides input and who decides. A deadline should support review rather than force premature approval.
 
 ## Recommendation
 
-[State the proposed direction and requested decision.]
+[Proposed direction and requested decision]
 
-## Context and problem
+Put the choice being requested first. Do not bury it under implementation detail.
 
-[Evidence, impact and urgency.]
+## Problem and evidence
 
-## Goals and non-goals
+[Current issue, impact, evidence, urgency]
 
-[Desired outcomes and explicit exclusions.]
+Explain why a decision is needed and link actual evidence. Separate observed facts from assumptions.
 
-## Constraints
+## Goals, non-goals and constraints
 
-[Requirements that must be respected.]
+[Outcomes, exclusions, requirements]
+
+Identify what matters to the decision and what is outside its scope. Avoid expanding the RFC into unrelated work.
+
+## Options and trade-offs
+
+[Option, benefits, costs, risks]
+
+Compare reasonable choices, including the status quo when relevant. Do not manufacture weak alternatives.
 
 ## Proposal
 
-[Describe the approach.]
+[Recommended approach and rationale]
 
-## Alternatives and trade-offs
-
-[Compare credible options, including the status quo where relevant.]
+Give sufficient detail to evaluate the choice. Save unnecessary implementation detail for the design.
 
 ## Risks and open questions
 
-[Risk or question, owner, due date.]
+[Issue, owner, due date]
+
+Surface uncertainties and explain what would resolve them. Do not fill gaps with guesses.
 
 ## Decision
 
-[Outcome, rationale, date, dissent and revisit conditions.]
+[Outcome, decider, date, rationale, dissent]
+
+Record the actual decision and conditions after review. Preserve important disagreement and revisit triggers.
