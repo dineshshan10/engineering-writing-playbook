@@ -1,22 +1,18 @@
 # Engineering Writing in the AI Era
 
-I have come to appreciate the importance of a strong writing culture throughout my engineering career, across different organizations.
+Writing is an essential part of engineering culture. It helps teams clarify problems, evaluate alternatives, make decisions and preserve technical reasoning.
 
-Writing brings clarity to a problem, makes technical reasoning visible and gives others an opportunity to challenge an idea before it becomes an implementation.
+AI has made producing engineering documents easier. But has it made the documents more useful?
 
-With AI, writing engineering documents has become considerably easier. But I wonder if we are getting better at communicating our thinking or simply getting faster at producing documents.
+## Writing in the AI era
 
-## The problem with AI-generated documents
+A detailed design document can now be generated from a few prompts. Yet even a polished document can leave fundamental questions unanswered.
 
-AI can turn a few notes into a detailed design document. That is useful, but a polished document can still leave fundamental questions unanswered.
+What problem are we solving? Why this approach? What trade-offs are we accepting? How will we validate the design?
 
-What problem are we solving? Why did we choose this approach? What alternatives did we consider? How do we know the design will work?
+The problem with AI slop is not the use of AI or the length of a document. It is the volume of content that adds little value to the reader.
 
-When these questions remain unanswered, more content creates more work for reviewers.
-
-The problem is not AI-generated writing or the length of a document. It is content that adds volume without adding clarity.
-
-**Writing is part of the thinking process, not just the output of it.**
+**Good engineering writing makes the thinking visible.**
 
 ## Choose the right document
 
