@@ -1,31 +1,47 @@
 # Architecture decision record (ADR)
 
-Preserve the rationale for a significant technical decision.
+Use an ADR to preserve the rationale for a significant technical decision. Keep one decision per record.
 
-## Metadata
+Copy the headings and replace the placeholders with project-specific information. Keep only sections relevant to the reader.
 
-[ADR ID] · [Status] · [Date] · [Decision owners]
+## Header
+
+[ADR ID] · [Title] · [Status] · [Date] · [Decision owner]
+
+Use a specific title naming the decision. Distinguish proposed, accepted and superseded records.
 
 ## Context
 
-[Describe the forces, constraints and assumptions behind the decision.]
+[Problem, constraints and assumptions]
+
+Explain the circumstances that made a choice necessary. Include only details needed to understand the decision later.
 
 ## Decision
 
-[State the selected approach.]
+[Selected approach]
+
+State exactly what was chosen and its scope. Do not disguise an unresolved proposal as an accepted decision.
 
 ## Alternatives considered
 
-[Options and reasons for rejecting them.]
+[Option, trade-off, reason rejected]
+
+Capture credible alternatives and why they were not selected. Avoid hindsight that makes the outcome appear inevitable.
 
 ## Consequences
 
-[Benefits, costs, limitations and operational implications.]
+[Benefits, costs, limitations and obligations]
+
+Record what becomes easier or harder, including operational responsibilities and dependencies. Do not list only advantages.
 
 ## Revisit conditions
 
-[Evidence or changes that would justify reconsideration.]
+[Trigger or changed assumption]
 
-## Related records
+Specify when the decision should be reconsidered. Link a superseding ADR instead of silently rewriting historical rationale.
 
-[Links to related or superseding decisions.]
+## Related documents
+
+[RFC, design, implementation or superseding ADR links]
+
+Link supporting material so readers can recover the reasoning without duplicating it.
