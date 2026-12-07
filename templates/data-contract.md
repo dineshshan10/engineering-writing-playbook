@@ -1,22 +1,53 @@
 # Data contract
-## Copyable template
-- Dataset / version / status / producer / consumers:
-- Schema (types, nullability, definitions):
-- Grain / keys / units / timezone:
-- Quality rules and enforcement:
-- Freshness and completeness:
-- Security / access:
-- Compatibility / notification / deprecation:
-- Support / runbook:
 
-## Example (fictional)
-orders_v2; version 2.0.0; draft; producer: data platform; consumers: finance and analytics.
-| Field | Type | Nullable | Meaning |
-| --- | --- | --- | --- |
-| order_id | string | no | Order identifier |
-| line_id | string | no | Line identifier within order |
-| qty | integer | no | Nonnegative item quantity |
-| unit_price_cents | integer | no | Nonnegative USD unit price |
-| line_status | string | no | pending, delivered, cancelled |
-| source_version | integer | no | Monotonic version per key |
-Grain: one current row per (order_id, line_id). Revenue: sum qty × unit_price_cents for delivered rows only; this simplified example excludes tax, discounts and refunds. Enforce keys, allowed statuses and exact eligible-source reconciliation before publishing. Daily publication by 07:00 UTC for source changes through 00:00 UTC, with explicit watermark and stale indicator. Restrict access to approved consumers. Treat grain changes, removals, semantic changes and new enum values as potentially breaking; assess actual consumer compatibility and agree migration before rollout. Owner: data platform on-call; use the approved publication runbook.
+Use this to make the producer-consumer agreement explicit and enforceable. A schema alone is not a complete contract.
+
+Copy the headings and replace the placeholders with project-specific information. Keep only sections relevant to the reader.
+
+## Header
+
+[Dataset] · [Version] · [Status] · [Producer] · [Consumers]
+
+Name the accountable producer and intended consumers. Distinguish a proposed contract from an active commitment.
+
+## Schema
+
+[Field] · [Type] · [Nullability] · [Description]
+
+Describe the actual interface and required fields. Avoid relying on names alone to convey meaning.
+
+## Semantics
+
+[Grain] · [Keys] · [Units] · [Timezone] · [Business definitions]
+
+Specify what each record represents and how important values are interpreted. Address ambiguity around aggregation, timestamps and identity.
+
+## Quality and enforcement
+
+[Rule] · [Threshold] · [Enforcement point] · [Failure behavior]
+
+Define testable guarantees and what happens when they fail. Do not promise guarantees that are not enforced.
+
+## Freshness and completeness
+
+[Cadence] · [Watermark] · [Expected coverage] · [Stale behavior]
+
+Define when data is available and how consumers recognize incomplete or stale data. Distinguish event time from publication time.
+
+## Security and access
+
+[Classification] · [Permissions] · [Retention]
+
+State applicable access and privacy requirements. Do not expose sensitive values in the contract.
+
+## Change policy
+
+[Compatibility rules] · [Versioning] · [Notice] · [Deprecation]
+
+Explain how changes are assessed and coordinated with consumers. Do not assume every additive change is automatically compatible.
+
+## Support
+
+[Owner] · [Escalation path] · [Runbook link]
+
+Make it clear who responds to violations and where recovery procedures live.
