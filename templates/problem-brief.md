@@ -1,41 +1,22 @@
 # Problem brief
 
-Use this to establish shared understanding before committing to a solution.
+<!-- Establish the problem before committing to a solution. -->
 
-Copy the headings and replace the placeholders with project-specific information. Keep only sections relevant to the reader.
-
-## Header
-
-[Title] · [Owner] · [Date]
-
-Name the issue and who is responsible for investigating it.
+**Owner:**  
+**Date:**
 
 ## Problem
 
-[Problem and affected users]
+<!-- What is happening today, and who is affected? Describe the problem independently of a preferred solution. -->
 
-Describe what happens today and why it is undesirable. Avoid presenting a preferred solution as the problem.
+## Evidence and impact
 
-## Evidence
-
-[Measurements, observations, source links]
-
-Provide evidence with relevant scope and time period. Label hypotheses and unknowns rather than inventing numbers.
-
-## Impact and urgency
-
-[Consequences and why now]
-
-Explain what is blocked, costly or risky. Avoid overstating urgency without evidence.
+<!-- What observations or measurements support the problem? Explain the consequences and urgency. Link sources and distinguish facts from assumptions. -->
 
 ## Desired outcome
 
-[Observable improvement]
-
-Define success independently of a particular implementation.
+<!-- What observable improvement would establish success? Avoid prescribing implementation prematurely. -->
 
 ## Open questions
 
-[Question, owner, next step]
-
-Identify missing information and how it will be obtained.
+<!-- What remains unknown? Identify how each material uncertainty will be investigated. -->
