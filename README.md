@@ -44,7 +44,7 @@ These are purposes, not mandatory handoffs. An RFC can include design details; a
 
 ## Use the templates as writing guides
 
-Each linked template combines a document outline, placeholders and concise guidance on what belongs in each section and what to avoid. Copy the relevant headings and replace the placeholders with information from your actual project.
+Each linked template is a copy-ready Markdown document with conventional section headings and concise authoring guidance in HTML comments. Open the source or raw view to see the guidance, then write beneath the headings. Comments remain hidden in the rendered document. Keep the sections that serve your actual project.
 
 Do not invent a scenario, metric, decision or approval just to fill a section. If a detail is unknown, mark it as an open question. If a section is irrelevant, omit it or explain why when the omission could affect review.
 
