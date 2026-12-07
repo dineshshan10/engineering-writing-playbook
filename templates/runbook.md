@@ -1,53 +1,31 @@
 # Runbook
 
-Use this to guide operators through diagnosis and recovery. A runbook must reflect the actual environment and be validated before operational use.
+<!-- Guide safe diagnosis and recovery for a specific operational condition. Verify all procedures against the actual environment. -->
 
-Copy the headings and replace the placeholders with project-specific information. Keep only sections relevant to the reader.
-
-## Header
-
-[Alert name] · [Owner] · [Severity criteria] · [Last verified date]
-
-Identify the alert or failure mode and accountable owner. Record when the procedure was last tested, not merely when it was edited.
+**Owner:**  
+**Alert or failure mode:**  
+**Last verified:**
 
 ## Symptoms and impact
 
-[Observed signals] · [Affected systems]
-
-Describe how to recognize the problem and assess impact. Distinguish symptoms from suspected causes.
-
-## Initial checks
-
-[Verified dashboard or command] · [Expected result]
-
-Start with fast, safe diagnostic checks. Include actual tested commands and permissions; never invent commands or expose credentials.
+<!-- Describe observable signals, affected systems and severity criteria. -->
 
 ## Diagnosis
 
-[Observed signal] → [Next diagnostic step]
-
-Explain how results narrow down likely causes. Avoid assuming the first error message is the root cause.
+<!-- Start with safe checks. Include verified commands or monitoring links, expected results and diagnostic branches. -->
 
 ## Mitigation
 
-[Prerequisites] · [Procedure] · [Risk] · [Stop condition]
-
-Document tested actions and their effects. State when an operator must stop, seek approval or escalate instead of continuing.
+<!-- Document tested steps, prerequisites, permissions, risks and stop conditions. Do not include credentials or unverified commands. -->
 
 ## Escalation
 
-[Contact role] · [Channel] · [Evidence to share]
-
-Make it clear who to contact and when. Keep contact paths current.
+<!-- State when to escalate, the contact role or channel, and the evidence to provide. -->
 
 ## Recovery verification
 
-[Observable recovery criteria]
-
-Verify the service and affected outputs, not just that a command succeeded. Specify relevant thresholds and any follow-up monitoring.
+<!-- Specify observable recovery criteria and checks of affected outputs. A successful command alone is not proof of recovery. -->
 
 ## Follow-up
 
-[Incident record] · [Evidence] · [Runbook changes]
-
-Preserve evidence and improve the procedure after a drill or incident. Do not mark untested changes as verified.
+<!-- Describe evidence preservation and any required incident records or runbook updates. -->
