@@ -1,11 +1,27 @@
 # Status update
-## Copyable template
-- Period / owner / status:
-- Outcome and progress:
-- Evidence / milestones:
-- Risks / blockers:
-- Decisions or help needed:
-- Next steps / owner / date:
 
-## Example (fictional)
-Dec 16; platform lead; at risk. Consumer inventory complete and design approved. Pilot delayed because snapshot access is pending. No production change yet. Need access owner to confirm a date by Dec 17; escalate if missed. Data engineering will run pilot after access, then update migration forecast.
+Communicate progress and unblock work.
+
+## Metadata
+
+[Reporting period] · [Owner] · [Status]
+
+## Summary
+
+[Current state and key takeaway.]
+
+## Progress
+
+[Completed work and supporting evidence.]
+
+## Risks and blockers
+
+[Impact, owner and mitigation.]
+
+## Decisions or help needed
+
+[Specific request and deadline.]
+
+## Next steps
+
+[Action, owner and due date.]
