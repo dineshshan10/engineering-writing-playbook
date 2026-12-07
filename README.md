@@ -1,110 +1,114 @@
 # Engineering Writing in the AI Era
 
-*A practical guide to writing documents that help engineers think, decide, build and operate.*
+I have come to appreciate the importance of a strong writing culture throughout my engineering career, across different organizations.
 
-One thing I appreciated about working at Meta was its writing culture. Writing is an important way for engineers to communicate their thinking and invite feedback before committing to a direction.
+Writing brings clarity to a problem, makes technical reasoning visible and gives others an opportunity to challenge an idea before it becomes an implementation.
 
-That matters even more today. AI can produce a ten-page design document in minutes. But the people reviewing it still need to understand the problem, evaluate the evidence and challenge the proposed solution.
+With AI, writing engineering documents has become considerably easier. But I wonder if we are getting better at communicating our thinking or simply getting faster at producing documents.
 
-The cost of producing a document has fallen. The responsibility of making a sound decision has not.
+## The problem with AI-generated documents
 
-## Start with the reader, not the template
+AI can turn a few notes into a detailed design document. That is useful, but a polished document can still leave fundamental questions unanswered.
 
-A document is useful when its reader can do something after reading it that they could not do before.
+What problem are we solving? Why did we choose this approach? What alternatives did we consider? How do we know the design will work?
 
-Before writing, answer five questions:
+When these questions remain unanswered, more content creates more work for reviewers.
 
-1. **Audience:** Who needs this information?
-2. **Purpose:** What should this document accomplish?
-3. **Context:** What does the reader need to understand?
-4. **Reasoning:** What evidence, assumptions and trade-offs matter?
-5. **Outcome:** What decision, action or understanding should follow?
+The problem is not AI-generated writing or the length of a document. It is content that adds volume without adding clarity.
 
-For a decision document, put the recommendation and requested decision first. For a runbook, put the symptom and first safe action first. For a README, explain what the system does and how to get started.
+**Writing is part of the thinking process, not just the output of it.**
 
-A template should support the purpose, not dictate the length.
+## Choose the right document
 
-## Choose the document that fits the job
+Not every engineering problem needs a design document.
 
-| Document | Question it answers | Expected outcome |
-| --- | --- | --- |
-| [Problem brief](templates/problem-brief.md) | What problem deserves attention? | Shared understanding |
-| [Proposal](templates/proposal.md) | Why invest in this work? | Prioritization decision |
-| [RFC](templates/rfc.md) | Which direction should we choose? | Reviewed decision |
-| [Design document](templates/design-doc.md) | How should we build it safely? | Implementable design |
-| [ADR](templates/decision-record.md) | Why did we make this choice? | Durable decision history |
-| [Execution plan](templates/execution-plan.md) | How will we deliver it? | Owned milestones |
-| [Status update](templates/status-update.md) | Where do we stand? | Shared status and unblocked work |
-| [Runbook](templates/runbook.md) | How do we diagnose and recover? | Safe operational action |
-| [Incident review](templates/incident-review.md) | What happened and what must change? | Learning and owned actions |
-| [Engineering README](templates/readme.md) | How do I use this system? | Independent onboarding |
-| [Data contract](templates/data-contract.md) | What can consumers rely on? | Testable agreement |
+Sometimes the team is still trying to understand a problem. Sometimes the direction is clear, but the implementation needs review. Sometimes the decision has already been made and only the reasoning needs to be preserved.
 
-These are purposes, not mandatory handoffs. An RFC can include design details; a design document can itself be the decision vehicle. Small changes may need only a pull request. Record significant decisions in an ADR when future engineers will need the rationale.
+These are different writing needs.
 
-## Use the templates as writing guides
+- [Problem brief](templates/problem-brief.md) helps establish the problem and its impact before proposing a solution.
+- [Proposal](templates/proposal.md) makes the case for investing time and resources.
+- [RFC](templates/rfc.md) invites feedback on a proposed direction and helps reach a decision.
+- [Design document](templates/design-doc.md) explains how a system will be built and the technical trade-offs involved.
+- [Architecture decision record](templates/decision-record.md) preserves a significant decision and its rationale.
+- [Execution plan](templates/execution-plan.md) establishes milestones, ownership and dependencies.
+- [Status update](templates/status-update.md) communicates progress, risks and decisions needed.
+- [Runbook](templates/runbook.md) guides diagnosis, mitigation and recovery.
+- [Incident review](templates/incident-review.md) explains what happened and what needs to change.
+- [Engineering README](templates/readme.md) helps engineers understand and use a system.
+- [Data contract](templates/data-contract.md) defines what producers and consumers agree to support.
 
-Each linked template is a copy-ready Markdown document with conventional section headings and concise authoring guidance in HTML comments. Open the source or raw view to see the guidance, then write beneath the headings. Comments remain hidden in the rendered document. Keep the sections that serve your actual project.
+These documents are not mandatory steps in a workflow. An RFC and a design document can be combined when appropriate. A small, reversible change may need nothing more than a pull request.
 
-Do not invent a scenario, metric, decision or approval just to fill a section. If a detail is unknown, mark it as an open question. If a section is irrelevant, omit it or explain why when the omission could affect review.
+## What makes a document useful
 
-## Make reasoning visible
+I find it helpful to focus on a few principles when writing or reviewing engineering documents.
 
-The most useful design documents explain not only what will be built but why alternatives were rejected.
+**Make the purpose clear.** A reviewer should understand what feedback or action is expected without reading the entire document.
 
-**State the recommendation early.** Readers should not have to reach page seventeen to discover the decision being requested.
+**Define goals and non-goals.** Explicit scope boundaries keep discussions focused on the problem being solved.
 
-**Separate goals from non-goals.** Goals describe the outcomes the work must achieve. Non-goals establish plausible boundaries that prevent scope creep.
+**Explain the reasoning.** A design becomes more useful when it captures why an approach was selected, which alternatives were considered and what trade-offs were accepted.
 
-**Distinguish evidence from assumptions.** Measurements, cost estimates and proposed targets are different kinds of information. Label them accordingly.
+**Separate facts from assumptions.** Measurements, estimates and proposed targets should be distinguishable. Missing information should remain an open question.
 
-**Discuss realistic alternatives.** Include the current approach or deferral when meaningful. Do not manufacture weak alternatives just to make a preferred option look better.
+**Make correctness verifiable.** Define acceptance criteria and explain how the system will be tested. For data systems, this may involve grain, uniqueness, source reconciliation, freshness and compatibility with existing consumers.
 
-**Describe failure and recovery.** What if a backfill is incomplete? What if a consumer still depends on the previous schema? What would trigger rollback? Design these paths before deployment.
+**Consider failure and recovery.** Explain what happens when a dependency fails, a migration is interrupted or a rollout needs to be reversed.
 
-**Define success.** For data changes, relevant checks may include key uniqueness, source completeness, reconciliation at a consistent snapshot and consumer sign-off before cutover.
+The depth of these sections depends on the complexity and risk of the work. They are not a checklist that every document must satisfy.
 
-## Run the review, not just the document
+## Writing and reviewing are connected
 
-Match the process to the risk. A reversible query optimization may need a pull request and a benchmark. A change to shared data semantics deserves input from affected consumers.
+A document is useful only if the people affected by the work can engage with it.
 
-For consequential decisions, name the decision owner, relevant reviewers, requested decision and target date. Circulate a draft early enough for feedback to change the outcome.
+For consequential decisions, establish who needs to review the proposal, who owns the decision and when a decision is needed. Circulate drafts while feedback can still influence the outcome.
 
-Separate blocking concerns, suggestions and questions. A blocking concern should explain the risk and what would resolve it. Required reviewers must respond; silence is not approval. Record the decision, unresolved dissent and conditions for revisiting it.
+Separate blocking concerns from suggestions. Record important decisions and their rationale. Update documentation when implementation changes the original design.
 
-After implementation, update living documentation to reflect the system that actually shipped. Preserve historical decision rationale and link superseding decisions rather than silently rewriting history.
+This is particularly important in data engineering, where a change to the grain of a shared table or the definition of a metric can affect consumers beyond the team making the change.
 
-## AI changes the reader as well as the writer
+A technically sound implementation is not enough if the people relying on it do not understand what changed.
 
-A design document may now become an input to a coding agent. Ambiguity about keys, permissions, error handling or acceptance criteria can become an implementation assumption.
+## How AI fits into the writing process
 
-Use AI to:
+AI is useful throughout the document lifecycle.
 
-- Organize notes and improve readability.
-- Identify unsupported claims and missing alternatives.
-- Generate edge cases and propose testable acceptance criteria.
-- Challenge a design from the perspective of consumers and operators.
+It can organize notes into a coherent draft, challenge assumptions, identify missing alternatives and suggest edge cases. It can also help remove unnecessary content and make a document easier to review.
 
-Keep responsibility for facts, decisions, constraints and approval with the people accountable for the system. Use approved tools for confidential material. Never let generated text invent benchmarks, review approvals or incident histories.
+But the author remains responsible for the evidence, technical decisions and claims made in the document.
 
-For agent-facing specifications, include explicit inputs and outputs, constraints, examples, testable acceptance criteria and stop conditions. Ask the agent to surface consequential ambiguity rather than make silent decisions.
+There is another dimension to this. Engineering documents increasingly serve as input to coding agents. An ambiguous interface or an unspecified failure condition can become an unintended implementation decision.
 
-See the [AI writing guide](ai-writing-guide.md) and [review checklist](review-checklist.md).
+Clear contracts, constraints, acceptance criteria and boundaries matter to both human engineers and agents.
 
-## Make it a culture, not a process
+I would rather start with a few well-reasoned notes and use AI to improve them than start with a comprehensive generated document and try to recover the reasoning afterward.
 
-A template cannot create a writing culture by itself. Teams need to read drafts, challenge assumptions respectfully, make decisions and maintain what they publish.
+## Engineering Writing Playbook
 
-Start small. Choose a document that the team already writes, improve one example, and use it as a reference in the next review. Remove sections that do not serve the reader; mark important omitted concerns as not applicable when useful.
+I put together a public collection of 11 engineering document templates based on established writing practices.
 
-The goal is not to produce more documentation. It is to reduce ambiguity, make reasoning available to others and leave behind knowledge that survives the people who wrote it.
+Each template contains conventional section headings and concise authoring guidance in Markdown comments. The guidance is visible in the source but hidden in the rendered document.
 
-AI can help with the writing. We still need to own the thinking.
+The templates can be copied directly and adapted to the needs of an actual project. There is no requirement to use every section or every document.
 
-## Further reading
+The repository also includes an [AI writing guide](ai-writing-guide.md) and an [engineering document review checklist](review-checklist.md).
 
-- [Design Docs at Google — Malte Ubl](https://www.industrialempathy.com/posts/design-docs-at-google/)
-- [Documenting Architecture Decisions — Michael Nygard](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
-- [Postmortem Culture — Google SRE](https://sre.google/sre-book/postmortem-culture/)
+[Explore the Engineering Writing Playbook on GitHub](https://github.com/dineshshan10/engineering-writing-playbook).
 
-The templates are original, adaptable guidance, not official templates from Meta, Google or any other employer.
+These are independently developed templates informed by publicly available engineering practices. They are not official templates from any employer.
+
+## Final thoughts
+
+A strong writing culture does not come from requiring more documents. It comes from making reasoning visible, encouraging meaningful review and preserving knowledge that others can build on.
+
+Templates provide a useful starting point. AI can make the writing process easier. Neither replaces engineering judgment.
+
+Thanks for reading!
+
+## References
+
+- [Design Docs at Google by Malte Ubl](https://www.industrialempathy.com/posts/design-docs-at-google/)
+- [Markdown Architectural Decision Records](https://github.com/adr/madr)
+- [Rust RFC template](https://github.com/rust-lang/rfcs/blob/master/0000-template.md)
+- [Postmortem Culture in the Google SRE book](https://sre.google/sre-book/postmortem-culture/)
