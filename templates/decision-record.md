@@ -1,16 +1,31 @@
-# Architecture decision record
-## Copyable template
-- ID / status / date / decision owners:
-- Context and constraints:
-- Decision:
-- Alternatives:
-- Consequences and assumptions:
-- Revisit conditions / related records:
+# Architecture decision record (ADR)
 
-## Example (fictional)
-ADR-001; accepted Dec 10 by platform lead.
-Context: inconsistent revenue semantics and multiple order-grain consumers.
-Decision: publish versioned line-grain orders_v2 and order-grain compatibility view; retain v1 during migration.
-Alternatives: fix v1 totals alone; defer. Both avoid migration but do not satisfy the desired line-level interface.
-Consequences: clearer semantics; extra storage and dual operation; consumers must migrate explicitly.
-Revisit if compatibility upkeep exceeds agreed budget or consumer requirements change. Preserve this rationale; link a superseding ADR if direction changes.
+Preserve the rationale for a significant technical decision.
+
+## Metadata
+
+[ADR ID] · [Status] · [Date] · [Decision owners]
+
+## Context
+
+[Describe the forces, constraints and assumptions behind the decision.]
+
+## Decision
+
+[State the selected approach.]
+
+## Alternatives considered
+
+[Options and reasons for rejecting them.]
+
+## Consequences
+
+[Benefits, costs, limitations and operational implications.]
+
+## Revisit conditions
+
+[Evidence or changes that would justify reconsideration.]
+
+## Related records
+
+[Links to related or superseding decisions.]
