@@ -42,31 +42,11 @@ A template should support the purpose, not dictate the length.
 
 These are purposes, not mandatory handoffs. An RFC can include design details; a design document can itself be the decision vehicle. Small changes may need only a pull request. Record significant decisions in an ADR when future engineers will need the rationale.
 
-## A practical example: changing a shared orders dataset
+## Use the templates as writing guides
 
-All examples in this repository are fictional, including names, numbers, dates and systems.
+Each linked template combines a document outline, placeholders and concise guidance on what belongs in each section and what to avoid. Copy the relevant headings and replace the placeholders with information from your actual project.
 
-Imagine an order-level dataset used by finance and analytics. Finance uses the original order total while analytics calculates delivered line-item revenue. Cancellations create differences between the reports. In a fictional sample, the discrepancy is 3%.
-
-A polished but weak proposal might say:
-
-> We should modernize our data architecture to improve consistency and enable scalable analytics.
-
-What is being changed? Who is affected? What makes it successful?
-
-A more useful opening would be:
-
-> Recommend publishing a versioned order-line dataset, with an order-level compatibility view. Keep the existing interface until consumers migrate. Validate delivered revenue against the authoritative order-line source before cutover.
-
-This gives reviewers a decision to challenge. The recommendation is specific, but the trade-offs still need examination.
-
-### Capture the reasoning
-
-An RFC compares keeping order grain and correcting totals, introducing a versioned line-grain dataset, and deferring the change. Each option has benefits and costs. An accepted ADR records the selected direction and why it was chosen.
-
-The design document establishes the composite key, handling of cancellations and late corrections, migration, access controls, testing and rollback. The execution plan identifies owners and dependencies. A data contract describes what consumers can rely on. A runbook explains what to do when publication fails.
-
-The same problem produces different documents because each reader has a different job.
+Do not invent a scenario, metric, decision or approval just to fill a section. If a detail is unknown, mark it as an open question. If a section is irrelevant, omit it or explain why when the omission could affect review.
 
 ## Make reasoning visible
 
@@ -74,15 +54,15 @@ The most useful design documents explain not only what will be built but why alt
 
 **State the recommendation early.** Readers should not have to reach page seventeen to discover the decision being requested.
 
-**Separate goals from non-goals.** For the example above, correcting delivered revenue is a goal. Redesigning the checkout service is not.
+**Separate goals from non-goals.** Goals describe the outcomes the work must achieve. Non-goals establish plausible boundaries that prevent scope creep.
 
-**Distinguish evidence from assumptions.** A measured discrepancy, an estimated migration cost and a proposed latency target are different kinds of information. Label them accordingly.
+**Distinguish evidence from assumptions.** Measurements, cost estimates and proposed targets are different kinds of information. Label them accordingly.
 
 **Discuss realistic alternatives.** Include the current approach or deferral when meaningful. Do not manufacture weak alternatives just to make a preferred option look better.
 
 **Describe failure and recovery.** What if a backfill is incomplete? What if a consumer still depends on the previous schema? What would trigger rollback? Design these paths before deployment.
 
-**Define success.** For example, require unique composite keys, no missing expected source keys, exact reconciliation of eligible delivered revenue in integer cents for a common snapshot, and explicit consumer sign-off before switching traffic.
+**Define success.** For data changes, relevant checks may include key uniqueness, source completeness, reconciliation at a consistent snapshot and consumer sign-off before cutover.
 
 ## Run the review, not just the document
 
