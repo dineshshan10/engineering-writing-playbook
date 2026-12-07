@@ -1,53 +1,41 @@
-# Request for Comments (RFC)
+# RFC
 
-Use an RFC when a meaningful direction needs input or a decision across stakeholders. Small reversible changes may need only a pull request.
+<!-- Seek feedback on a consequential proposed direction; use a lightweight discussion or pull request for routine changes. -->
 
-Copy the headings and replace the placeholders with project-specific information. Keep only sections relevant to the reader.
+**Author:**  
+**Status:** Draft  
+**Reviewers:**  
+**Decision owner:**  
+**Review deadline:**
 
-## Header
+## Summary
 
-[Author] · [Status] · [Decision owner] · [Reviewers] · [Target date]
+<!-- State the proposed change and the decision or feedback requested. -->
 
-Clarify who provides input and who decides. A deadline should support review rather than force premature approval.
+## Motivation
 
-## Recommendation
+<!-- Why is this change needed? What problem, evidence and constraints matter? -->
 
-[Proposed direction and requested decision]
+## Goals and non-goals
 
-Put the choice being requested first. Do not bury it under implementation detail.
-
-## Problem and evidence
-
-[Current issue, impact, evidence, urgency]
-
-Explain why a decision is needed and link actual evidence. Separate observed facts from assumptions.
-
-## Goals, non-goals and constraints
-
-[Outcomes, exclusions, requirements]
-
-Identify what matters to the decision and what is outside its scope. Avoid expanding the RFC into unrelated work.
-
-## Options and trade-offs
-
-[Option, benefits, costs, risks]
-
-Compare reasonable choices, including the status quo when relevant. Do not manufacture weak alternatives.
+<!-- Describe the outcomes and meaningful exclusions. -->
 
 ## Proposal
 
-[Recommended approach and rationale]
+<!-- Describe the proposed approach in enough detail for reviewers to reason about its consequences. -->
 
-Give sufficient detail to evaluate the choice. Save unnecessary implementation detail for the design.
+## Drawbacks
 
-## Risks and open questions
+<!-- What costs, limitations and risks does this proposal introduce? -->
 
-[Issue, owner, due date]
+## Alternatives
 
-Surface uncertainties and explain what would resolve them. Do not fill gaps with guesses.
+<!-- What other credible approaches were considered, including the status quo? Why is the proposal preferred? -->
+
+## Unresolved questions
+
+<!-- Identify material uncertainties and how they will be resolved. -->
 
 ## Decision
 
-[Outcome, decider, date, rationale, dissent]
-
-Record the actual decision and conditions after review. Preserve important disagreement and revisit triggers.
+<!-- Record the outcome, date, rationale and important dissent after review. -->
