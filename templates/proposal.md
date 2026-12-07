@@ -1,31 +1,47 @@
 # Proposal
 
-Request investment or prioritization.
+Use this to request investment, prioritization or sponsorship.
 
-## Metadata
+Copy the headings and replace the placeholders with project-specific information. Keep only sections relevant to the reader.
+
+## Header
 
 [Author] · [Sponsor] · [Decision owner] · [Target date]
 
+Identify who is requesting investment and who can authorize it.
+
 ## Recommendation
 
-[State the requested investment or action.]
+[Requested investment or action]
+
+State what approval is needed, including resources or scope. Avoid an ambiguous request for general support.
 
 ## Problem and evidence
 
-[Explain the need and link supporting evidence.]
+[Need, impact and source links]
+
+Explain why the work deserves attention. Separate facts from estimates.
 
 ## Expected value
 
-[Success measures and expected benefits.]
+[Benefits, success measures, assumptions]
+
+Show how value will be evaluated. Do not claim returns that have not been measured.
 
 ## Scope and non-goals
 
-[Included and excluded work.]
+[Deliverables and exclusions]
 
-## Options and trade-offs
+Bound the commitment and make dependencies explicit.
 
-[Options, costs, benefits and risks.]
+## Options, cost and risks
+
+[Options, resource estimates, trade-offs]
+
+Compare credible alternatives and explain uncertainties in estimates.
 
 ## Decision and next steps
 
-[Outcome, rationale, owner and date.]
+[Outcome, rationale, owner, date]
+
+Record the actual decision and what follows; do not imply authorization before it exists.
