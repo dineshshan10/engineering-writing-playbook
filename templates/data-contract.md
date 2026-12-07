@@ -1,53 +1,32 @@
-# Data contract
+# Data contract: [Dataset]
 
-Use this to make the producer-consumer agreement explicit and enforceable. A schema alone is not a complete contract.
+<!-- Describe the agreement between data producers and consumers. This is a human-readable outline, not a machine-valid contract specification. -->
 
-Copy the headings and replace the placeholders with project-specific information. Keep only sections relevant to the reader.
-
-## Header
-
-[Dataset] · [Version] · [Status] · [Producer] · [Consumers]
-
-Name the accountable producer and intended consumers. Distinguish a proposed contract from an active commitment.
+**Version:**  
+**Status:** Draft  
+**Producer / owner:**  
+**Consumers:**
 
 ## Schema
 
-[Field] · [Type] · [Nullability] · [Description]
-
-Describe the actual interface and required fields. Avoid relying on names alone to convey meaning.
+<!-- Describe fields, types, nullability and definitions. Link the authoritative schema or machine-readable contract. -->
 
 ## Semantics
 
-[Grain] · [Keys] · [Units] · [Timezone] · [Business definitions]
+<!-- Define grain, keys, units, timezones and business meaning, including aggregation behavior where applicable. -->
 
-Specify what each record represents and how important values are interpreted. Address ambiguity around aggregation, timestamps and identity.
+## Quality and service levels
 
-## Quality and enforcement
-
-[Rule] · [Threshold] · [Enforcement point] · [Failure behavior]
-
-Define testable guarantees and what happens when they fail. Do not promise guarantees that are not enforced.
-
-## Freshness and completeness
-
-[Cadence] · [Watermark] · [Expected coverage] · [Stale behavior]
-
-Define when data is available and how consumers recognize incomplete or stale data. Distinguish event time from publication time.
+<!-- Specify testable quality rules, freshness, completeness, enforcement and failure behavior. State only guarantees the producer can support. -->
 
 ## Security and access
 
-[Classification] · [Permissions] · [Retention]
+<!-- Describe classification, access restrictions and retention requirements without exposing sensitive data. -->
 
-State applicable access and privacy requirements. Do not expose sensitive values in the contract.
+## Change management
 
-## Change policy
-
-[Compatibility rules] · [Versioning] · [Notice] · [Deprecation]
-
-Explain how changes are assessed and coordinated with consumers. Do not assume every additive change is automatically compatible.
+<!-- Define compatibility, versioning, notice, migration and deprecation rules. Assess consumer impact before declaring changes compatible. -->
 
 ## Support
 
-[Owner] · [Escalation path] · [Runbook link]
-
-Make it clear who responds to violations and where recovery procedures live.
+<!-- Identify ownership, escalation and links to monitoring and recovery procedures. -->
