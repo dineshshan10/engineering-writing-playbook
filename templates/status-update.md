@@ -1,41 +1,23 @@
 # Status update
 
-Use this to help stakeholders understand progress and make timely decisions. Keep updates short and oriented around changes since the last report.
+<!-- Communicate material progress, risks and decisions. Keep it brief. -->
 
-Copy the headings and replace the placeholders with project-specific information. Keep only sections relevant to the reader.
-
-## Header
-
-[Reporting period] · [Owner] · [Status]
-
-Specify the period and status relative to agreed goals. Explain what the status means rather than relying on a color alone.
+**Reporting period:**  
+**Owner:**  
+**Status:**
 
 ## Summary
 
-[Current state and key takeaway]
-
-Lead with what changed and what matters now. Avoid a chronological recap of every activity.
+<!-- State the current position relative to the goal and any important change. -->
 
 ## Progress
 
-[Completed outcome] · [Evidence or milestone link]
+<!-- Report completed outcomes and meaningful progress since the last update. Link evidence when helpful. -->
 
-Report delivered outcomes and material progress. Separate work completed from work merely started.
+## Blockers and decisions needed
 
-## Risks and blockers
-
-[Issue] · [Impact] · [Owner] · [Mitigation]
-
-Name anything threatening delivery and its expected impact. Do not wait for certainty before communicating a material risk.
-
-## Decisions or help needed
-
-[Request] · [Decision owner] · [Deadline]
-
-Be specific about what others need to do. Avoid vague requests for support.
+<!-- State material risks, their impact and specific requests for help, with owners or deadlines. -->
 
 ## Next steps
 
-[Action] · [Owner] · [Target date]
-
-Describe the next meaningful outcomes and any change to the delivery forecast.
+<!-- Identify the next meaningful outcomes and any change to the forecast. -->
